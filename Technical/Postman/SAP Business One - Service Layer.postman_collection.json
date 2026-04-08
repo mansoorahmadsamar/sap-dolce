@@ -1,0 +1,324 @@
+{
+	"info": {
+		"_postman_id": "5c352232-258d-4117-90b8-e7f9341c997b",
+		"name": "SAP Business One - Service Layer",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "5395670",
+		"_collection_link": "https://planetary-flare-215294.postman.co/workspace/bf86c5e5-3e42-4cb6-ac7b-315a22c0deda/collection/5395670-5c352232-258d-4117-90b8-e7f9341c997b?action=share&source=collection_link&creator=5395670"
+	},
+	"item": [
+		{
+			"name": "Login",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {},
+				"strictSSL": false
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"CompanyDB\": \"DBDOCLE\",\r\n  \"UserName\": \"manager\",\r\n  \"Password\": \"Dolce@sap2026\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v2/Login",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v2",
+						"Login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get ChartOfAccounts",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v1/ChartOfAccounts",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v1",
+						"ChartOfAccounts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get BusinessPartners",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v1/BusinessPartners",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v1",
+						"BusinessPartners"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Items",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v2/Items",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v2",
+						"Items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Dimensions / Cost Centers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v2/Items",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v2",
+						"Items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "metadata",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v2/Items",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v2",
+						"Items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Company Information",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {},
+				"strictSSL": false
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v1/CompanyService_GetCompanyInfo",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v1",
+						"CompanyService_GetCompanyInfo"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Journal Entries",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"ReferenceDate\": \"2025-07-09\",\r\n  \"DueDate\": \"2025-07-09\",\r\n  \"TaxDate\": \"2025-07-09\",\r\n  \"Memo\": \"Salary Accrual for Admin Staff June 2025\",\r\n  \"JournalEntryLines\": [\r\n    {\r\n      \"AccountCode\": \"O30102001\",  \r\n      \"Debit\": 100000,\r\n      \"LineMemo\": \"Accrued Salaries Expense Admin Staff - June 2025\",\r\n      \"CostingCode\": \"CH01\"\r\n    },\r\n    {\r\n      \"AccountCode\": \"L20201002\",  \r\n      \"Credit\": 100000,\r\n      \"LineMemo\": \"Salary Payable Admin Staff- June 2025\",\r\n      \"CostingCode\": \"CH01\"\r\n    }\r\n  ]\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}b1s/v2/JournalEntries",
+					"host": [
+						"{{base_url}}b1s"
+					],
+					"path": [
+						"v2",
+						"JournalEntries"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "https://107.22.245.212:50000/",
+			"type": "string"
+		}
+	]
+}

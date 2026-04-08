@@ -1,0 +1,40 @@
+# SSH Keys — never commit
+*.pem
+*.key
+*.ppk
+
+# Password and credential files — never commit
+*password*.txt
+*passwords*.txt
+*credentials*.txt
+sap-passwords.txt
+manager_password_backup.txt
+
+# Temporary Office files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Node modules
+node_modules/
+
+# Claude internal files
+.claude/
+.qodo/
+
+# Archives (large files)
+*.rar
+*.zip
+
+# nginx zip template (keep extracted folder)
+Technical/nginx_conf OP 2602.zip
+
+# Large video files (too large for GitHub)
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# OS files
+.DS_Store
+Thumbs.db

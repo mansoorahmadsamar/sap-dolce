@@ -1,0 +1,11 @@
+aws s3 sync SAP_HANA_STUDIO s3://hana-media-files/hana-media/SAP_HANA_STUDIO/
+
+SAP_HANA_CLIENT
+
+
+curl -k -I https://localhost:40020/Portal/index.html
+curl -k -I https://localhost:40020/LicenseControlCenter/index.html
+curl -k -I https://localhost:40020/SLD/index.html
+
+
+curl -k -I https://107.22.245.212:40000/Portal/
